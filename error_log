@@ -1,0 +1,375 @@
+[26-Aug-2025 09:27:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:27:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:27:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:27:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:27:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:27:54 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 09:27:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 09:28:46 UTC] Order placement failed: Table 'bhavikkitret_craftsy_angel.products' doesn't exist
+[26-Aug-2025 09:28:58 UTC] Order placement failed: Table 'bhavikkitret_craftsy_angel.products' doesn't exist
+[26-Aug-2025 09:29:22 UTC] Order placement failed: Table 'bhavikkitret_craftsy_angel.products' doesn't exist
+[26-Aug-2025 09:31:45 UTC] Order placement failed: Table 'bhavikkitret_craftsy_angel.products' doesn't exist
+[26-Aug-2025 09:36:39 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:36:39 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:36:39 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:36:39 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:36:39 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:37:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:37:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:37:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:37:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:37:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:38:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:38:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:38:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:38:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:38:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:38:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:38:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:38:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:38:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:38:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:39:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:39:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:39:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:39:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:39:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:39:15 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 09:39:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 09:39:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:39:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:39:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:39:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:39:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:44:53 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 09:44:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 09:46:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:46:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:46:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:46:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:46:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 09:49:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 09:49:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 09:49:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 09:49:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 09:49:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:01:15 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:01:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:01:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:01:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:01:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:01:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:01:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:06:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:06:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:06:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:06:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:06:36 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:35:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:35:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:35:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:35:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:35:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:37:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'bhavikkitret_craftsy_angel.products' doesn't exist in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php:24
+Stack trace:
+#0 /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php(24): mysqli->prepare('SELECT o.order_...')
+#1 {main}
+  thrown in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 24
+[26-Aug-2025 10:37:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'bhavikkitret_craftsy_angel.products' doesn't exist in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php:24
+Stack trace:
+#0 /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php(24): mysqli->prepare('SELECT o.order_...')
+#1 {main}
+  thrown in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 24
+[26-Aug-2025 10:41:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:41:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:41:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:41:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:41:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:41:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:41:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:41:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:41:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:41:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:41:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:41:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:41:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:41:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:41:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:42:27 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:42:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:43:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:43:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:43:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:43:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:43:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:43:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:43:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:43:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:43:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:43:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:48:52 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:48:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:49:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:49:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:49:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:49:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:49:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:50:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:50:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:50:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:50:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:50:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:51:20 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:51:20 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[26-Aug-2025 10:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:51:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'bhavikkitret_craftsy_angel.products' doesn't exist in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php:24
+Stack trace:
+#0 /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php(24): mysqli->prepare('SELECT o.order_...')
+#1 {main}
+  thrown in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 24
+[26-Aug-2025 10:53:47 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:53:47 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:53:47 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:53:47 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:53:47 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[26-Aug-2025 10:53:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[26-Aug-2025 10:53:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[26-Aug-2025 10:53:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[26-Aug-2025 10:53:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[26-Aug-2025 10:53:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:24:49 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:24:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:25:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/checkout.php on line 313
+[27-Aug-2025 07:25:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/checkout.php on line 314
+[27-Aug-2025 07:25:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:25:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:25:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:25:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:25:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:27:01 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:27:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:27:07 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:27:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:27:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:27:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:27:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:27:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:27:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:28:33 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:28:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:28:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:28:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:28:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:28:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:28:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:36:24 UTC] PHP Warning:  Undefined variable $first_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 94
+[27-Aug-2025 07:36:24 UTC] PHP Warning:  Undefined variable $last_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 94
+[27-Aug-2025 07:36:24 UTC] PHP Warning:  Undefined variable $order_items_html in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 106
+[27-Aug-2025 07:36:24 UTC] PHP Warning:  Undefined variable $grand_total in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 109
+[27-Aug-2025 07:36:24 UTC] PHP Warning:  Undefined variable $email in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 134
+[27-Aug-2025 07:36:24 UTC] PHP Deprecated:  mail(): Passing null to parameter #1 ($to) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 134
+[27-Aug-2025 07:36:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:36:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:36:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:36:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:36:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:37:31 UTC] PHP Warning:  Undefined variable $first_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 94
+[27-Aug-2025 07:37:31 UTC] PHP Warning:  Undefined variable $last_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 94
+[27-Aug-2025 07:37:31 UTC] PHP Warning:  Undefined variable $order_items_html in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 106
+[27-Aug-2025 07:37:31 UTC] PHP Warning:  Undefined variable $grand_total in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 109
+[27-Aug-2025 07:37:31 UTC] PHP Warning:  Undefined variable $email in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 134
+[27-Aug-2025 07:37:31 UTC] PHP Deprecated:  mail(): Passing null to parameter #1 ($to) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 134
+[27-Aug-2025 07:37:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:37:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:37:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:37:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:37:31 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:39:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:39:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:39:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:39:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:39:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:39:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:39:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:39:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:39:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:39:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:40:58 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:40:58 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:41:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:41:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:41:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:41:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:41:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:41:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:41:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:41:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:41:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:41:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:51:59 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:51:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:52:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:52:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:52:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:52:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:52:14 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:52:19 UTC] PHP Warning:  Undefined variable $first_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 88
+[27-Aug-2025 07:52:19 UTC] PHP Warning:  Undefined variable $last_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 88
+[27-Aug-2025 07:52:19 UTC] PHP Warning:  Undefined variable $grand_total in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 92
+[27-Aug-2025 07:52:19 UTC] PHP Warning:  Undefined variable $email in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 117
+[27-Aug-2025 07:52:19 UTC] PHP Deprecated:  mail(): Passing null to parameter #1 ($to) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 117
+[27-Aug-2025 07:52:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 07:52:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 07:52:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 07:52:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 07:52:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 07:55:08 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:55:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:57:18 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 07:57:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 08:03:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 08:03:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 08:03:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 08:03:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 08:03:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 08:52:04 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 08:52:04 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 08:52:04 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 08:52:04 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 08:52:04 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 08:52:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 08:52:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 08:52:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 08:52:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 08:52:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 09:08:08 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 09:08:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 09:08:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 09:08:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 09:08:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 09:08:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 09:08:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 09:08:51 UTC] PHP Warning:  Undefined variable $first_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 95
+[27-Aug-2025 09:08:51 UTC] PHP Warning:  Undefined variable $last_name in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 95
+[27-Aug-2025 09:08:51 UTC] PHP Warning:  Undefined variable $grand_total in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 98
+[27-Aug-2025 09:08:51 UTC] PHP Warning:  Undefined variable $email in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 125
+[27-Aug-2025 09:08:51 UTC] PHP Deprecated:  mail(): Passing null to parameter #1 ($to) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/cancel_order.php on line 125
+[27-Aug-2025 09:08:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 09:08:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 09:08:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 09:08:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 09:08:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 09:09:18 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 09:09:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[27-Aug-2025 09:09:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 09:09:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 09:09:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 09:09:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 09:09:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 09:11:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 09:11:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 09:11:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 09:11:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 09:11:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 09:11:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 09:11:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 09:11:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 09:11:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 09:11:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 10:46:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 10:46:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 10:46:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 10:46:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 10:46:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[27-Aug-2025 10:46:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[27-Aug-2025 10:46:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[27-Aug-2025 10:46:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[27-Aug-2025 10:46:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[27-Aug-2025 10:46:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[28-Aug-2025 04:33:02 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 04:33:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:45:37 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:45:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:45:56 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:45:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:46:18 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:46:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:47:57 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:47:57 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:53:14 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:53:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:53:19 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 05:53:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 08:28:13 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 08:28:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 08:28:21 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 08:28:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 10:12:17 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 10:12:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 10:17:27 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 10:17:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 10:50:41 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 10:50:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 11:17:04 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[28-Aug-2025 11:17:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:23:59 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:23:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:42:17 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:42:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:42:41 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:42:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:44:06 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:44:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:45:11 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 05:45:11 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:25:04 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:25:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:25:05 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:25:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:36:19 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:36:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:41:58 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 06:41:58 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:19:51 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:19:51 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:20:10 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:20:10 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:28:41 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:28:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:32:13 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:32:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 08:32:54 UTC] PHP Warning:  Undefined array key "state" in /home/bhavikkitret/public_html/craftsy-angel/place_order.php on line 23
+[29-Aug-2025 08:32:54 UTC] PHP Deprecated:  mysqli_real_escape_string(): Passing null to parameter #2 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/place_order.php on line 23
+[29-Aug-2025 08:32:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[29-Aug-2025 08:32:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[29-Aug-2025 08:32:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[29-Aug-2025 08:32:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[29-Aug-2025 08:32:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[29-Aug-2025 08:34:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[29-Aug-2025 08:34:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[29-Aug-2025 08:34:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[29-Aug-2025 08:34:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[29-Aug-2025 08:34:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[29-Aug-2025 08:39:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 349
+[29-Aug-2025 08:39:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 355
+[29-Aug-2025 08:39:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 361
+[29-Aug-2025 08:39:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 367
+[29-Aug-2025 08:39:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/bhavikkitret/public_html/craftsy-angel/my-account.php on line 373
+[29-Aug-2025 09:10:47 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 09:10:47 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 10:01:15 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 10:01:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 10:01:21 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 10:01:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:00:21 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:00:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:00:47 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:00:47 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:01:59 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:01:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:02:00 UTC] PHP Warning:  Undefined variable $row in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
+[29-Aug-2025 11:02:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/bhavikkitret/public_html/craftsy-angel/products.php on line 116
